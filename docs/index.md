@@ -17,7 +17,7 @@
 | [nano-core](nano-core.html) | Unified, **zero-dependency Node.js microservice runtime and CLI** wiring together seven mo |
 | [nano-cqrs](nano-cqrs.html) | An event-sourced Command Query Responsibility Segregation (CQRS) state machine in pure Nod |
 | [nano-crdt](nano-crdt.html) | A state-based CRDT library in pure Node.js implementing Grow-Only Counters (`GCounter`), P |
-| [nano-cron](nano-cron.html) | A deterministic 5-field UTC cron expression parser, next-trigger calculator, and tick-driv |
+| [nano-cron](nano-cron.html) | Zero-dependency Node.js **Cron Job Scheduler, Task Runner & Live Web Dashboard**. |
 | [nano-dag](nano-dag.html) | A lightweight Directed Acyclic Graph (DAG) task orchestrator in pure Node.js featuring Kah |
 | [nano-db](nano-db.html) | A lightweight, crash-safe embedded storage engine, HTTP REST server, browser query studio, |
 | [nano-docs](nano-docs.html) | Zero-dependency Node.js **Static Markdown Documentation Site Generator & Live Dev Server** |
