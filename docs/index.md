@@ -1,6 +1,6 @@
 # Nano Ecosystem Documentation
 
-> Unified documentation portal generated from **44** local `nano-*` repositories using [nano-docs](nano-docs.html).
+> Unified documentation portal generated from **46** local `nano-*` repositories using [nano-docs](nano-docs.html).
 
 ## Indexed Projects
 
@@ -21,6 +21,8 @@
 | [nano-dag](nano-dag.html) | A lightweight Directed Acyclic Graph (DAG) task orchestrator in pure Node.js featuring Kah |
 | [nano-db](nano-db.html) | A lightweight, crash-safe embedded storage engine, HTTP REST server, browser query studio, |
 | [nano-docs](nano-docs.html) | Zero-dependency Node.js **Static Markdown Documentation Site Generator & Live Dev Server** |
+| [nano-env-sync](nano-env-sync.html) | Zero-dependency Node.js **.env Secret Leak Scanner, AES-256-GCM Encrypted Vault & Diff CLI |
+| [nano-git-pulse](nano-git-pulse.html) | Zero-dependency Node.js **Multi-Repo Git Status Auditor, Commit Velocity Tracker & Web Das |
 | [nano-gossip](nano-gossip.html) | An epidemic gossip membership and failure detection protocol in pure Node.js featuring inc |
 | [nano-graph](nano-graph.html) | A lightweight directed weighted graph database in pure Node.js supporting Breadth-First Se |
 | [nano-hashring](nano-hashring.html) | A deterministic consistent hashing ring in pure Node.js featuring SHA-256 32-bit ring proj |
