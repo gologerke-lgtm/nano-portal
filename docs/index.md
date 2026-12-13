@@ -19,7 +19,7 @@
 | [nano-crdt](nano-crdt.html) | A state-based CRDT library in pure Node.js implementing Grow-Only Counters (`GCounter`), P |
 | [nano-cron](nano-cron.html) | Zero-dependency Node.js **Cron Job Scheduler, Task Runner & Live Web Dashboard**. |
 | [nano-dag](nano-dag.html) | A lightweight Directed Acyclic Graph (DAG) task orchestrator in pure Node.js featuring Kah |
-| [nano-db](nano-db.html) | A lightweight, crash-safe embedded storage engine, HTTP REST server, browser query studio, |
+| [nano-db](nano-db.html) | Zero-dependency Node.js **Embedded Document Database** with Append-Only Write-Ahead Log (W |
 | [nano-docs](nano-docs.html) | Zero-dependency Node.js **Static Markdown Documentation Site Generator & Live Dev Server** |
 | [nano-env-sync](nano-env-sync.html) | Zero-dependency Node.js **.env Secret Leak Scanner, AES-256-GCM Encrypted Vault & Diff CLI |
 | [nano-git-pulse](nano-git-pulse.html) | Zero-dependency Node.js **Multi-Repo Git Status Auditor, Commit Velocity Tracker & Web Das |
