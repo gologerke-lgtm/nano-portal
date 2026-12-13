@@ -1,6 +1,6 @@
 # Nano Ecosystem Documentation
 
-> Unified documentation portal generated from **46** local `nano-*` repositories using [nano-docs](nano-docs.html).
+> Unified documentation portal generated from **47** local `nano-*` repositories using [nano-docs](nano-docs.html).
 
 ## Indexed Projects
 
@@ -35,6 +35,7 @@
 | [nano-lock](nano-lock.html) | A distributed lease manager and fencing-token storage guard in pure Node.js featuring TTL- |
 | [nano-lsm](nano-lsm.html) | A Log-Structured Merge-Tree (LSM-Tree) key-value storage engine in pure Node.js featuring  |
 | [nano-merkle](nano-merkle.html) | A cryptographic SHA-256 Merkle Tree in pure Node.js featuring balanced binary hash layers, |
+| [nano-mock-api](nano-mock-api.html) | Zero-dependency Node.js **Instant JSON REST API Mock Server** with persistent disk storage |
 | [nano-pool](nano-pool.html) | An asynchronous connection and worker pool manager in pure Node.js featuring bounded `max` |
 | [nano-proxy](nano-proxy.html) | A lightweight HTTP/1.1 reverse proxy and round-robin load balancer in pure Node.js featuri |
 | [nano-queue](nano-queue.html) | A lightweight, crash-safe distributed task queue, HTTP job broker, multi-process worker po |
