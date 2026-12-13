@@ -1,6 +1,6 @@
 # Nano Ecosystem Documentation
 
-> Unified documentation portal generated from **48** local `nano-*` repositories using [nano-docs](nano-docs.html).
+> Unified documentation portal generated from **49** local `nano-*` repositories using [nano-docs](nano-docs.html).
 
 ## Indexed Projects
 
@@ -54,3 +54,4 @@
 | [nano-wal](nano-wal.html) | A crash-recoverable append-only Write-Ahead Log (WAL) and in-memory key-value storage engi |
 | [nano-webhook-relay](nano-webhook-relay.html) | Zero-dependency Node.js **Webhook Inspector, HMAC-SHA256 Verifier & Replay Server** with a |
 | [nano-webhook-worker](nano-webhook-worker.html) | Zero-dependency Node.js webhook receiver with HMAC-SHA256 verification, exponential backof |
+| [nano-ws](nano-ws.html) | Zero-dependency Node.js **RFC 6455 WebSocket Server, Pub/Sub Topic Broker & Live Chat UI** |
