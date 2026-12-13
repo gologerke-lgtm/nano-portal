@@ -1,6 +1,6 @@
 # Nano Ecosystem Documentation
 
-> Unified documentation portal generated from **47** local `nano-*` repositories using [nano-docs](nano-docs.html).
+> Unified documentation portal generated from **48** local `nano-*` repositories using [nano-docs](nano-docs.html).
 
 ## Indexed Projects
 
@@ -40,6 +40,7 @@
 | [nano-proxy](nano-proxy.html) | A lightweight HTTP/1.1 reverse proxy and round-robin load balancer in pure Node.js featuri |
 | [nano-queue](nano-queue.html) | A lightweight, crash-safe distributed task queue, HTTP job broker, multi-process worker po |
 | [nano-raft](nano-raft.html) | A lightweight Raft consensus engine in pure Node.js implementing term-based leader electio |
+| [nano-rate-limit](nano-rate-limit.html) | Zero-dependency Node.js **Token-Bucket & Sliding-Window Rate Limiter, Reverse-Proxy Guard  |
 | [nano-regex](nano-regex.html) | A linear-time regular expression compiler and matcher in pure Node.js implementing Shuntin |
 | [nano-rest-api-kit](nano-rest-api-kit.html) | Zero-dependency Node.js REST API boilerplate built with native `node:http` and `node:crypt |
 | [nano-saga](nano-saga.html) | A distributed transaction orchestrator in pure Node.js implementing multi-step Saga workfl |
